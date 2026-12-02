@@ -40,6 +40,12 @@ If you have any questions about our SMS program or this Privacy Policy, please c
 Consumer Access
 We provide a clear way for consumers to reach the message sender with questions about the SMS program or privacy policy through the contact information available on this website.
 
+Contact Information
+If you have questions about this message or how your information is handled, please contact the sender using the contact details provided with the message.
+
+Protection of Personal Data
+We maintain safeguards designed to protect personal data from unauthorized access, use, disclosure, or sharing.
+
 **Classic Motor Sports**  
 3939 S Blue Star Dr  
 Traverse City, MI 49685-8707  
