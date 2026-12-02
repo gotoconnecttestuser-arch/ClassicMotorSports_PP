@@ -34,6 +34,11 @@ You may opt out of text messages at any time by replying **STOP** to a message f
 We take reasonable steps to protect your information. We retain information for as long as needed to provide our services, maintain business records, and meet legal obligations.
 
 ## Contact us
+Contact Information
+If you have any questions about our SMS program or this Privacy Policy, please contact us using the contact information provided on this website.
+
+Consumer Access
+We provide a clear way for consumers to reach the message sender with questions about the SMS program or privacy policy through the contact information available on this website.
 
 **Classic Motor Sports**  
 3939 S Blue Star Dr  
