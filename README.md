@@ -1,2 +1,43 @@
-# ClassicMotorSports_PP
-ClassicMotorSports_PP
+# Classic Motor Sports SMS Privacy Policy
+
+**Effective date: December 2, 2026**
+
+Classic Motor Sports respects your privacy. This SMS Privacy Policy explains how we collect, use, and protect information associated with our text messaging program.
+
+## Information we collect
+
+When you agree to receive text messages from us, we may collect your name, mobile phone number, consent information, message history, and information you provide about appointments, services, orders, or support requests.
+
+## How we use your information
+
+We use this information to send and respond to text messages about:
+
+- Appointment scheduling and reminders
+- Service and repair updates
+- Order and parts information
+- Direct customer support
+
+Message frequency varies based on your interactions with us. Message and data rates may apply.
+
+## Information sharing
+
+We do not sell or share mobile phone numbers or SMS opt-in information with third parties or affiliates for their marketing or promotional purposes. We do not transfer SMS consent to third parties.
+
+We may use service providers to help us operate our messaging program and provide customer service. These providers may access information only as needed to perform services on our behalf. We may also disclose information when required by law.
+
+## Your choices
+
+You may opt out of text messages at any time by replying **STOP** to a message from us. You may receive a final confirmation message. For assistance, reply **HELP** or contact us using the information below.
+
+## Security and retention
+
+We take reasonable steps to protect your information. We retain information for as long as needed to provide our services, maintain business records, and meet legal obligations.
+
+## Contact us
+
+**Classic Motor Sports**  
+3939 S Blue Star Dr  
+Traverse City, MI 49685-8707  
+Phone: **231-252-0284**  
+Email: **don@classictc.com**
+
