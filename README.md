@@ -8,6 +8,12 @@ Classic Motor Sports respects your privacy. This SMS Privacy Policy explains how
 
 When you agree to receive text messages from us, we may collect your name, mobile phone number, consent information, message history, and information you provide about appointments, services, orders, or support requests.
 
+Consumer SMS registration data is not transferred or disclosed to external organizations.
+
+The only exception is to service providers acting solely on the company’s behalf to support messaging operations.
+
+SMS consent and related consumer data are never transferred for any purpose inconsistent with this policy.
+
 ## How we use your information
 
 We use this information to send and respond to text messages about:
