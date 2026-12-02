@@ -25,6 +25,13 @@ We do not sell or share mobile phone numbers or SMS opt-in information with thir
 
 We may use service providers to help us operate our messaging program and provide customer service. These providers may access information only as needed to perform services on our behalf. We may also disclose information when required by law.
 
+We maintain administrative, technical, and physical safeguards designed to protect user data against unauthorized access, use, alteration, and disclosure.
+
+Administrative safeguards: Access to user data is limited to authorized personnel and service providers who need the information to perform their duties and who are subject to confidentiality obligations.
+Technical safeguards: We use appropriate technical measures to help secure user data and reduce the risk of unauthorized access or disclosure.
+Physical safeguards: We apply physical security measures intended to protect systems and records containing user data.
+We review and maintain these safeguards as appropriate to support the ongoing security and confidentiality of user data.
+
 ## Your choices
 
 You may opt out of text messages at any time by replying **STOP** to a message from us. You may receive a final confirmation message. For assistance, reply **HELP** or contact us using the information below.
